@@ -5,6 +5,10 @@
 #include<iostream>
 #include<iomanip>
 
+double calc_transition_energy_eV(int Z, int n_i, int n_j)
+{
+  return 13.6*(Z*Z)*(1.0/(n_j*n_j)-1.0/(n_i*n_i));
+}
 int main()
 {
   // Declare variables here
@@ -80,7 +84,7 @@ int main()
       }
     }
     // Compute photon energy, Delta E = 13.6*(Z^2)*(1/n_j^2-1/n_i^2) eV
-    E_eV = 13.6*(Z*Z)*(1.0/(n_j*n_j)-1.0/(n_i*n_i));
+    E_eV = calc_transition_energy_eV(Z, n_i, n_j);
     E_J = EV_TO_J*E_eV;
     // Output answer
     if(unit=='J')
