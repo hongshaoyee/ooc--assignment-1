@@ -17,3 +17,15 @@ Added variable "again" for repetition. Add a while loop outside the main part to
 Figured out that the position of the continue to calculate part is outside the while(again=='y') so that the question is never asked.
 ## Seventh repository
 Checked the rubric and separate function to return energy
+
+#Disclosure of Delegation to Generative AI
+
+The authors declare the use of generative AI in the research and writing process. According to the GAIDeT taxonomy (2025), the following tasks were delegated to GAI tools under full human supervision:
+
+- Code generation
+
+The GAI tool used was: ChatGPT 5.2.
+Responsibility for the final manuscript lies entirely with the authors.
+GAI tools are not listed as authors and do not bear responsibility for the final outcomes.
+Declaration submitted by: Hansheng Ye
+Additional note: Used Chatgpt 5.2 for debugging and for installing the visual code G++ environment. Also used for self-teaching the use of terminal in C++
