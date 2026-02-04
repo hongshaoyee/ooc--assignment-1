@@ -92,19 +92,15 @@ int main()
       output=E_eV;
     }
     std::cout<<"Here is my answer:"<<output<<std::endl;
-  }
-  // ask if want to continue
-  while(true)
-  {
-    std::cout<<"Continue to calculate? y/n";
-    std::cin>>again;
-    if (again=='y'||again=='n'){break;}
-      else
-      {
-        std::cout<<"Continue to calculate? y/n";
-      }
-  }
   
-
+    // ask if want to continue
+    while(true)
+    {
+      std::cout<<"Continue to calculate? y/n";
+      std::cin>>again;
+      if (again=='y'||again=='n') break;
+      std::cout<<"Continue to calculate? y/n";
+    }
+  }
   return 0;
 }
