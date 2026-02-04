@@ -70,20 +70,23 @@ int main()
   {
     std::cout<<"Enter unit for output J (Joule) or e (eV):";
     std::cin>>unit;
-    if (unit=="J"||unit=="e"){break;}
-    else{std::out<<"Unit must be J or e"};
+    if (unit=='J'||unit=='e'){break;}
+    else
+    {
+      std::cout<<"Unit must be J or e";
+    }
   }
   // Compute photon energy, Delta E = 13.6*(Z^2)*(1/n_j^2-1/n_i^2) eV
   E_eV = 13.6*(Z*Z)*(1.0/(n_j*n_j)-1.0/(n_i*n_i));
   E_J = EV_TO_J*E_eV;
   // Output answer
-  if(unit="J")
+  if(unit=='J')
   {
-    output=E_J
+    output=E_J;
   }
-  if(unit="e")
+  if(unit=='e')
   {
-    output=E_eV
+    output=E_eV;
   }
   std::cout << "Here is my answer:" << output << std::endl;
 
