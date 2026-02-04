@@ -13,7 +13,9 @@ int main()
   int Z; //atomic number
   int n_i; //initial_quantum_number
   int n_j; //final_quantum_number
-  float E; //Energy
+  double E_eV; //Energy in eV
+  double E_J; //Energy in J
+  double output; //Output energy
   // Ask user to enter atomic number
   while(true)
   {
@@ -63,17 +65,27 @@ int main()
     }
     break;
   }
-  //Ask user to enter unit
+  // Ask user to enter unit
   while(true)
   {
     std::cout<<"Enter unit for output J (Joule) or e (eV):";
     std::cin>>unit;
     if (unit=="J"||unit=="e"){break;}
-    else{std::out<<"Unit must be "J" or "e"};
+    else{std::out<<"Unit must be J or e"};
   }
   // Compute photon energy, Delta E = 13.6*(Z^2)*(1/n_j^2-1/n_i^2) eV
+  E_eV = 13.6*(Z*Z)*(1.0/(n_j*n_j)-1.0/(n_i*n_i));
+  E_J = EV_TO_J*E_eV;
   // Output answer
-  std::cout << "Here is my answer:" << "..." << std::endl;
+  if(unit="J")
+  {
+    output=E_J
+  }
+  if(unit="e")
+  {
+    output=E_eV
+  }
+  std::cout << "Here is my answer:" << output << std::endl;
 
   return 0;
 }
