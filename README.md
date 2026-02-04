@@ -15,3 +15,5 @@ Fixed the error caused by = and == and double quotation mark and single quotatio
 Added variable "again" for repetition. Add a while loop outside the main part to introduce the repetition. The repetition works but it never asked if want to continue or not
 ## Sixth repository
 Figured out that the position of the continue to calculate part is outside the while(again=='y') so that the question is never asked.
+## Seventh repository
+Checked the rubric and separate function to return energy
