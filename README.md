@@ -18,7 +18,7 @@ Figured out that the position of the continue to calculate part is outside the w
 ## Seventh repository
 Checked the rubric and separate function to return energy
 
-#Disclosure of Delegation to Generative AI
+# Disclosure of Delegation to Generative AI
 
 The authors declare the use of generative AI in the research and writing process. According to the GAIDeT taxonomy (2025), the following tasks were delegated to GAI tools under full human supervision:
 
