@@ -103,7 +103,6 @@ int main()
       std::cout<<"Continue to calculate? y/n";
       std::cin>>again;
       if (again=='y'||again=='n') break;
-      std::cout<<"Continue to calculate? y/n";
     }
   }
   return 0;
