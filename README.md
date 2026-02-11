@@ -1,4 +1,6 @@
 # Steps building up the program
+This project is a C++ program developed for calculating atomic transition energies using the **Bohr model**.  
+The program allows users to input atomic and quantum parameters, validates the input, and outputs the corresponding transition energy in both **electronvolts (eV)** and **joules (J)**.
 ## First repository
 adjust the top notes of the skeleton
 add the constant that converts from electrovolt to joule
