@@ -3,9 +3,9 @@ This project is a C++ program developed for calculating atomic transition energi
 The program allows users to input atomic number 'Z' initial quantum number 'n_i' and final quantum number 'n_j', validates the input, and outputs the corresponding transition energy in both **electronvolts (eV)** and **joules (J)**. The program then computes the transition energy and prints the result, and optionally repeats the calculation.
 
 ## Physics model used
-The Bohr energy levels for a hydrogen-like atom scale as $Z^2$, so the photon energy for a transition from $ n_i \to n_j$ is:
+The Bohr energy levels for a hydrogen-like atom scale as $Z^2$, so the photon energy for a transition from $n_i \to n_j$ is:
 
-$$\Delta E = 13.6 \, Z^2 \left(\frac{1}{n_j^2} - \frac{1}{n_i^2}\right) \; \text{eV}$$
+$$\Delta E = 13.6\~Z^2 \left(\frac{1}{n_j^2}-\frac{1}{n_i^2}\right)~\mathrm{eV}$$
 
 I implemented this formula in a separate function:
 
